@@ -1,0 +1,225 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Tứ</title>
+    <link href="./styles_d5ac3ee4792650de05b8.css" rel="stylesheet">
+    <link rel="stylesheet" href="./custom.css">
+</head>
+<body>
+
+    <div id="home-screen" class="fallback-screen">
+
+        <div class="custom-home-container">
+            <img src="./assets/tutextb.png" alt="Tứ" class="new-layer-title">
+        
+            <button class="new-layer-btn" onclick="chuyenmanhinh()">
+                <img src="./assets/starttext.png" alt="Start" class="new-btn-text">
+            </button>
+        </div>
+        <div class="setting-btn start-setting" onclick="moSetting()">
+        <img src="./assets/settingicon.png" alt="Setting" class="setting-icon-img">
+        </div>
+
+    </div>
+
+<div id="main-screen" class="main-screen-bg" style="display: none;">
+
+        <div class="fixed-home-btn" onclick="quaylaihome()">
+            <img src="./assets/homeicon.png" alt="Home" class="home-icon-img">
+        </div>
+
+        <div class="setting-btn general-setting" onclick="moSetting()">
+            <img src="./assets/settingicon.png" alt="Setting" class="setting-icon-img">
+        </div>
+
+        <div class="main-content-wrapper">
+            <div class="squares-on-board">
+                
+                <div class="square-item" onclick="newpage('page-1')">
+                    <img src="./assets/Rectangle4.png" alt="Nền nút 1" class="btn-rect-img">
+                    <img src="./assets/Thang_Long_Tu_Tran.png" alt="Chữ 1" class="btn-rect-text-img">
+                </div>
+                
+                <div class="square-item" onclick="newpage('page-2')">
+                    <img src="./assets/Rectangle4.png" alt="Nền nút 2" class="btn-rect-img">
+                    <img src="./assets/Tu_Quy_Danh_Hoa.png" alt="Chữ 2" class="btn-rect-text-img">
+                </div>
+                
+                <div class="square-item" onclick="newpage('page-3')">
+                    <img src="./assets/Rectangle4.png" alt="Nền nút 3" class="btn-rect-img">
+                    <img src="./assets/Tu_Linh.png" alt="Chữ 3" class="btn-rect-text-img">
+                </div>
+                
+                <div class="square-item" onclick="newpage('page-4')">
+                    <img src="./assets/Rectangle4.png" alt="Nền nút 4" class="btn-rect-img">
+                    <img src="./assets/Tu_Nghe.png" alt="Chữ 4" class="btn-rect-text-img">
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- PAGE 1: Thăng Long Tứ Trấn -->
+    <div id="page-1" class="sub-page-bg" style="display: none;">
+
+        <div class="fixed-home-btn" onclick="quaylai('page-1')">
+            <img src="./assets/backicon.png" alt="Home" class="home-icon-img">
+        </div>
+
+        <div class="setting-btn general-setting" onclick="moSetting()">
+            <img src="./assets/settingicon.png" alt="Setting" class="setting-icon-img">
+        </div>
+
+        <div class="page-content-wrapper">
+            <div class="center-image-wrapper">
+                <img src="./assets/Rectangle4.png" class="main-page-image" >
+                <img src="./assets/Cam_Thanh.png" class="center-overlap-img">
+                <img src="./assets/trandong.png" class="sub-img pos-1">
+                <img src="./assets/trantay.png" class="sub-img pos-2">
+                <img src="./assets/tran_nam.png" class="sub-img pos-3">
+                <img src="./assets/tran_bac.png" class="sub-img pos-4">
+            </div>
+        </div>
+
+    </div>
+
+    <!-- PAGE 2: Tứ Quý Danh Hoa -->
+    <div id="page-2" class="sub-page-bg" style="display: none;">
+
+        <div class="fixed-home-btn" onclick="quaylai('page-2')">
+            <img src="./assets/backicon.png" alt="Home" class="home-icon-img">
+        </div>
+
+        <div class="setting-btn general-setting" onclick="moSetting()">
+            <img src="./assets/settingicon.png" alt="Setting" class="setting-icon-img">
+        </div>
+
+        <div class="page-content-wrapper">
+
+            <div class="tu-quy-container">
+            <div class="tranh-item">
+                <img src="./assets/Layer_85.png" alt="Tranh Xuân" class="tranh-img">
+            </div>
+            <div class="tranh-item">
+                <img src="./assets/Layer_80.png" alt="Tranh Hạ" class="tranh-img">
+            </div>
+            <div class="tranh-item">
+                <img src="./assets/Layer_81.png" alt="Tranh Thu" class="tranh-img">
+            </div>
+            <div class="tranh-item">
+                <img src="./assets/Layer_82.png" alt="Tranh Đông" class="tranh-img">
+            </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- PAGE 3: Tứ Linh -->
+    <div id="page-3" class="sub-page-bg" style="display: none;">
+
+        <div class="fixed-home-btn" onclick="quaylai('page-3')">
+            <img src="./assets/backicon.png" alt="Home" class="home-icon-img">
+        </div>
+
+        <div class="setting-btn general-setting" onclick="moSetting()">
+            <img src="./assets/settingicon.png" alt="Setting" class="setting-icon-img">
+        </div>
+
+        <div class="central-tulin-wrapper">
+            <img src="./assets/loinangluong.png" alt="Tứ Linh Central" class="tulin-central-img">
+        </div>
+
+        <div class="tulin-container">
+            <div class="side-img top"><img src="./assets/lan.png"></div>
+            
+            <div class="middle-row">
+                <div class="side-img left"><img src="./assets/phuong.png"></div>
+                <div class="side-img right"><img src="./assets/long.png"></div>
+            </div>
+            
+            <div class="side-img bottom"><img src="./assets/quy.png"></div>
+        </div>
+        
+    </div>
+
+    <!-- PAGE 4: Tứ Nghệ -->
+    <div id="page-4" class="sub-page-bg" style="display: none;">
+
+        <div class="fixed-home-btn" onclick="quaylai('page-4')">
+            <img src="./assets/backicon.png" alt="Home" class="home-icon-img">
+        </div>
+
+        <div class="setting-btn general-setting" onclick="moSetting()">
+            <img src="./assets/settingicon.png" alt="Setting" class="setting-icon-img">
+        </div>
+
+        <div class="page-content-wrapper">
+            <div class="tunghe-container">
+                <div class="tunghé-item"><img src="./assets/cam.png"></div>
+                <div class="tunghé-item"><img src="./assets/ky.png"></div>
+                <div class="tunghé-item"><img src="./assets/thi.png"></div>
+                <div class="tunghé-item"><img src="./assets/hoa.png"></div>
+            </div>
+        </div>
+
+    </div>
+    <div id="setting-popup" class="popup-overlay" style="display: none;">
+        <div class="popup-content">
+            <button class="close-popup-btn" onclick="dongSetting()">×</button>
+            
+            <h2>CÀI ĐẶT</h2>
+            <hr>
+            
+            <div class="setting-option">
+                <label>Âm thanh:</label>
+                <input type="checkbox" checked>
+            </div>
+            <div class="setting-option">
+                <label>Nhạc nền:</label>
+                <input type="checkbox" checked>
+            </div>
+        </div>
+    </div>
+
+<script>
+function chuyenmanhinh() {
+    document.getElementById('home-screen').style.setProperty('display', 'none', 'important');
+    document.getElementById('main-screen').style.setProperty('display', 'block', 'important');
+}
+
+function quaylaihome() {
+    document.getElementById('main-screen').style.setProperty('display', 'none', 'important');
+    document.getElementById('home-screen').style.setProperty('display', 'flex', 'important');
+}
+
+function newpage(idTrangMoi) {
+    document.getElementById('home-screen').style.setProperty('display', 'none', 'important');
+    document.getElementById('main-screen').style.setProperty('display', 'none', 'important');
+    
+    var trangMoi = document.getElementById(idTrangMoi);
+    if (trangMoi) {
+        trangMoi.style.setProperty('display', 'block', 'important');
+    } else {
+        console.error("Không tìm thấy trang có ID là: " + idTrangMoi);
+    }
+}
+
+function quaylai(idTrangHienTai) {
+    document.getElementById(idTrangHienTai).style.setProperty('display', 'none', 'important');
+    document.getElementById('main-screen').style.setProperty('display', 'block', 'important');
+}
+
+function moSetting() {
+    document.getElementById('setting-popup').style.setProperty('display', 'flex', 'important');
+}
+
+function dongSetting() {
+    document.getElementById('setting-popup').style.setProperty('display', 'none', 'important');
+}
+</script>
+
+</body>
+</html>
